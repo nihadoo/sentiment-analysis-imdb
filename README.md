@@ -21,8 +21,8 @@ This project implements **Deep Learning models** for sentiment analysis on IMDB 
 
 | Model | Accuracy | F1-Score |
 |-------|----------|----------|
-| BiLSTM (Adam) | ~89% | 0.885 |
-| ANN (Adam) | ~87% | 0.864 |
+| LSTM (Adam) | ~89% | 0.885 |
+| ANN (Adam) | ~86% | 0.857 |
 
 ## 🛠️ Technologies Used
 
